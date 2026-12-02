@@ -21,7 +21,7 @@ function About() {
                     <div className="about-detail">
                         <p>
                                 I'm a BCA graduate and aspiring Full-Stack Developer with a strong focus on React.
-                                js and modern web technologies. Currently pursuing a MERN Stack internship at Luminar
+                                js and modern web technologies. Currently pursuing a MEA(R)N Stack internship at Luminar
                                  Technolab, gaining hands-on experience in building responsive user interfaces and 
                                  developing full-stack applications. Familiar with Python Django, PHP, and MySQL, with 
                                  practical experience creating client-focused web solutions. Driven by a passion for

@@ -10,7 +10,7 @@ function Hero() {
                 <div className="availability"><span className="pulse"></span> AVAILABLE FOR OPPORTUNITIES</div>
                 <p className="hero-kicker">HELLO, I'M</p>
                 <h1 className='gold'>ANSAL<br /><span className="outline-text ">ASHIB</span><span className="red">.</span></h1>
-                <h2>ME(A)RN Stack Developer <b>+</b> React.js Developer</h2>
+                <h2>MEA(R)N Stack Developer <b>+</b> React.js Developer</h2>
                 <p className="hero-description">I'm a MERN Stack Developer with a strong focus on React.js and modern frontend 
                     development. Skilled in building responsive, interactive, and user-friendly web applications using React.js,
                      JavaScript, Node.js, Express.js, and MongoDB. Passionate about crafting intuitive digital experiences, writing
