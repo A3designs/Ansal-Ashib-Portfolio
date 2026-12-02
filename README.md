@@ -1,16 +1,69 @@
-# React + Vite
+# Ansal Ashib | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio website built using React.js to showcase my skills, projects, education, and development journey.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Portfolio](https://ansal-ashib-portfolio.vercel.app/)
 
-## React Compiler
+## 🚀 Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- CSS3
+- React Bootstrap
+- Material UI (MUI)
+- React Icons
+- Lucide React
+- Simple Icons
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Modern and clean UI
+- Fully responsive design
+- Smooth navigation
+- Skills and technology showcase
+- Projects section
+- About Me section
+- Contact section
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/A3designs/Ansal-Ashib-Portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Ansal-Ashib-Portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 👨‍💻 Developer
+
+**Ansal Ashib**
+
+MERN Stack Developer | React.js Developer
+
+- GitHub: [A3designs](https://github.com/A3designs)
+- Portfolio: [ansal-ashib-portfolio.vercel.app](https://ansal-ashib-portfolio.vercel.app/)
+
+---
+
+⭐ If you like this project, consider giving it a star!
