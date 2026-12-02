@@ -15,7 +15,7 @@ function About() {
 
                 <div className="about-grid">
                     <p className="about-lead">
-                        I turn ideas into <span>useful, engaging</span> digital experiences.
+                        Passionate Developer. <span> Creative Thinker.</span> Problem Solver.
                     </p>
 
                     <div className="about-detail">
